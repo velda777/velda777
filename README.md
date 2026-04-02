@@ -1,16 +1,15 @@
-## Hi there 👋
+##velda777
 
-<!--
-**velda777/velda777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+業務課題を自分で発見し、自分で解決し、現場に定着させるまでやり切る
+IT企画・業務改善マネージャーです。
 
-Here are some ideas to get you started:
+### 専門領域
+- 業務プロセス改善 / 社内DX推進
+- Python業務ツール開発（tkinter・pandas・SQLite・Teams連携）
+- ERPシステム導入支援（Grandit MIRAIMIL）
+- 現場と事務をつなぐ仕組み設計
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 主な実績
+- 半期棚卸差異：200件超 → 平均10件強（約95%削減）
+- 入出荷漏れ：10数件/日 → 0件
+- 月次照合作業：総額のみ対応 → 日次・明細レベルで30分以内に完結
